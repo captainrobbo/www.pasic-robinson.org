@@ -5,11 +5,27 @@ import preppy
 import yaml
 
 # MAIN_PIC = "2016/images/08_bergamo/IMG_C5199.jpg"
-MAIN_PIC = "2025/images/muscle.jpg"
+MAIN_PIC = "2026/IMG_1785.jpeg"
 MAIN_TEXT = """
 2025 is "in development" on 17-19 Dec, check back in a couple of days!
 """
 GALLERIES_BY_YEAR = {
+    "2026": [
+        dict(title="California",
+            imagedir="california",
+            captions={},
+            imagelist=[],
+            description="""
+            Our friends' daughter got married in November; we and the boys flew out for a beautiful wedding, and drove all the way up and down the California coast
+            """),
+        dict(title="Barbados",
+            imagedir="barbados",
+            captions={},
+            imagelist=[],
+            description="""
+            After a tough and busy November, we got awau for 9 days before Christmas to the beautiful island of Barbados.
+            """)
+        ],
     "2025": [
         dict(title="Lima, Peru",
             imagedir="latam",
