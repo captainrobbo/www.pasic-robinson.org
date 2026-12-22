@@ -7,10 +7,73 @@ import yaml
 # MAIN_PIC = "2016/images/08_bergamo/IMG_C5199.jpg"
 MAIN_PIC = "2026/IMG_1785.jpeg"
 MAIN_TEXT = """
-2025 is "in development" on 17-19 Dec, check back in a couple of days!
+2026 is "in development" on 21 December; check back in a couple of days!
 """
 GALLERIES_BY_YEAR = {
     "2026": [
+        dict(title="Hong Kong",
+            imagedir="asia_1",
+            captions={},
+            imagelist=[],
+            description="""
+            Hong Kong, beginning and end of our trip
+            """),
+        dict(title="Laos",
+            imagedir="asia_2",
+            captions={},
+            imagelist=[],
+            description="""
+            Vientiane, Vang Vieng and Luang Prabang
+            """),
+        dict(title="Vietnam",
+            imagedir="asia_3",
+            captions={},
+            imagelist=[],
+            description="""
+            Hanoi, Quy Nhon, Saigon and Phu Quoc
+            """),
+        dict(title="Northern Lights",
+            imagedir="tromso",
+            captions={},
+            imagelist=[],
+            description="""
+            Northern lights and huskies in Tromsø, Norway
+            """),
+        dict(title="Egypt",
+            imagedir="egypt",
+            captions={},
+            imagelist=[],
+            description="""
+            Cairo - modern, Islamic and Coptic;  Pyramids, Camels and Great Egyptian Museum; Alexandria
+            """),
+        dict(title="Europe: Mösel",
+            imagedir="europe_mosel",
+            captions={},
+            imagelist=[],
+            description="""
+            Mösel River
+            """),
+        dict(title="Europe: Innsbruck",
+            imagedir="europe_innsbruck",
+            captions={},
+            imagelist=[],
+            description="""
+            Innsbruck and Alpacas
+            """),
+        dict(title="Europe: Italy",
+            imagedir="europe_italy",
+            captions={},
+            imagelist=[],
+            description="""
+            Dolomites, Prosecco and Lakes
+            """),
+        dict(title="Europe: Istria",
+            imagedir="europe_istria",
+            captions={},
+            imagelist=[],
+            description="""
+            Istria
+            """),
         dict(title="California",
             imagedir="california",
             captions={},
