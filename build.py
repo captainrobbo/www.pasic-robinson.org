@@ -46,12 +46,12 @@ GALLERIES_BY_YEAR = {
             description="""
             Cairo - modern, Islamic and Coptic;  Pyramids, Camels and Great Egyptian Museum; Alexandria
             """),
-        dict(title="Europe: Mösel",
+        dict(title="Europe: Mosel",
             imagedir="europe_mosel",
             captions={},
             imagelist=[],
             description="""
-            Mösel River
+            Mosel River
             """),
         dict(title="Europe: Innsbruck",
             imagedir="europe_innsbruck",
