@@ -70,6 +70,14 @@ GALLERIES_BY_YEAR = {
             description="""
             We spent 5 days in Egypt over Andy's 60th birthday.  All facets of Cairo - modern, colonial, Islamic and Coptic;  Pyramids, Camels and Great Egyptian Museum; and Alexandria on the Mediterranean
             """),
+        dict(title="Birthday Party",
+            imagedir="andy_60",
+            captions={},
+            imagelist=[],
+            description="""
+            Andy scheduled his borthday party for May, two months late, in the hope of better weather.  Alas, it didn't work.  Nevertheless, many
+            old friends from college and other phases of life joined us for a very British beach party in the rain
+            """),
         dict(title="Europe: Mosel",
             imagedir="europe_mosel",
             captions={},
