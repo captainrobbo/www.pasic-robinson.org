@@ -47,14 +47,49 @@ GALLERIES_BY_YEAR = {
             , 
             flowers everywhere, and a teeming night market. Oh yes, and more Beer Lao and coconut pancakes!
             """),
-        dict(title="Vietnam",
-            imagedir="asia_3",
+        # dict(title="Vietnam",
+        #     imagedir="asia_3",
+        #     captions={},
+        #     imagelist=[],
+        #     description="""
+        #     From Northern Laos we flew an hour to Hanoi for our second visit to 'Nam'.  Foodie treats and communist monuments in Hanoi.  
+        #     Then a flight to Quy Nhon, a beautiful seaside town little known to tourists.  One night in Saigon.  Then a final few days 
+        #     in Phu Quoc, their somewhat over-built holiday island, enjoying water parks, fake Italian towns, and watching the Instagram bunnies.
+        #     """),
+        dict(title="Vietnam: Hanoi",
+            imagedir="viet_hanoi",
             captions={},
             imagelist=[],
             description="""
-            From Northern Laos we flew an hour to Hanoi for our second visit to 'Nam'.  Foodie treats and communist monuments in Hanoi.  
+            From Northern Laos we flew an hour to Hanoi for our second visit to 'Nam.  Foodie treats and communist monuments in Hanoi.  
             Then a flight to Quy Nhon, a beautiful seaside town little known to tourists.  One night in Saigon.  Then a final few days 
             in Phu Quoc, their somewhat over-built holiday island, enjoying water parks, fake Italian towns, and watching the Instagram bunnies.
+            """),
+        dict(title="Vietnam: Qui Nhon",
+            imagedir="viet_qn",
+            captions={},
+            imagelist=[],
+            description="""
+            Quy Nhon is a beautiful seaside town, little known to foreign tourists.  It has brick tower ruins from the ancient Cham kingdom, a long
+            waterfront promenade, and beautiful bays and villages on the seaside to north and south.  Paradise for both eating seafood,
+            and bargain priced beauty treatments.
+            """),
+        dict(title="Vietnam: Saigon",
+            imagedir="viet_saigon",
+            captions={},
+            imagelist=[],
+            description="""
+            Our next hop needed a night in Saigon.  Our hotel had a very cool cave pool in the lobby, a great view from the roof, and was by their version
+            of Canary Wharf, where well-to-do ladies meet for synchronised umbrella-twirling at dawn.  
+            """),
+        dict(title="Vietnam: Phu Quoc",
+            imagedir="viet_pq",
+            captions={},
+            imagelist=[],
+            description="""
+            We spent a final few days in Phu Quoc, Vietnam's somewhat over-built holiday island, enjoying water parks, two fake but
+            very impressive Italian towns (including a gondola ride on their Grand Canal), and watching the Instagram bunnies, as
+            well as our own little beach by our apartment; before a direct flight back to Hong Kong for our final two nights and return to UK.
             """),
         dict(title="Northern Lights",
             imagedir="tromso",
