@@ -18,33 +18,34 @@ GALLERIES_BY_YEAR = {
             description="""
             Hong Kong, beginning and end of our trip
             """),
-        dict(title="Laos",
-            imagedir="asia_2",
-            captions={},
-            imagelist=[],
-            description="""
-            From Hong Kong we flew into Vientiane, the capital.  Our hotel overlooked the Mekong.     
-            Then a train to Vang Vieng, a backpacker town full of adventure sports; 
-            and finally on to Luang Prabang, world capital of Buddhist temples, and perhaps the most 
-            beautfiful Asian city we have seen.
-            """),
         dict(title="Laos: Vientiane",
             imagedir="laos_vientiane",
             captions={},
             imagelist=[],
             description="""
+            A quick two-hour hop from HK took us to Vientiane, the capital of Laos.   We had a beautiful hotel 
+            overlooking the Mekong, walked out each night for dinner and massages in the nearby streets,  explored
+            temples and the occasional communist monument, and retired to our rooftop for sunsets over the Mekong
+
             """),
         dict(title="Laos: Vang Vieng",
             imagedir="laos_vangvieng",
             captions={},
             imagelist=[],
             description="""
+            Next step was Vang Vieng, a backpacker heaven and something like a hot-weather Chamonix.  We packed every possible type
+            of adventure sport into an action-filled day - ziplining, dry caves, wet caves, swimming in waterholes and kayaking down a beautiful river
+            - refuelling on Beer Lao and many types of Larb - then finished the stay with a stunning hot air balloon ride over the mountains.
             """),
         dict(title="Laos: Luang Prabang",
             imagedir="laos_luangprabang",
             captions={},
             imagelist=[],
             description="""
+            Two hours further up the super-modern Lao-China railway lies the old capital, on a small peninsula where the Nam Khan river meets the Mekong.
+            Luang Prabang is the most beautoful Asian city we have seen, with temples, cool cafes and bars, city blocks hiding elegant lakes
+            , 
+            flowers everywhere, and a teeming night market. Oh yes, and more Beer Lao and coconut pancakes!
             """),
         dict(title="Vietnam",
             imagedir="asia_3",
