@@ -28,6 +28,24 @@ GALLERIES_BY_YEAR = {
             and finally on to Luang Prabang, world capital of Buddhist temples, and perhaps the most 
             beautfiful Asian city we have seen.
             """),
+        dict(title="Laos: Vientiane",
+            imagedir="laos_vientiane",
+            captions={},
+            imagelist=[],
+            description="""
+            """),
+        dict(title="Laos: Vang Vieng",
+            imagedir="laos_vangvieng",
+            captions={},
+            imagelist=[],
+            description="""
+            """),
+        dict(title="Laos: Luang Prabang",
+            imagedir="laos_luangprabang",
+            captions={},
+            imagelist=[],
+            description="""
+            """),
         dict(title="Vietnam",
             imagedir="asia_3",
             captions={},
@@ -49,7 +67,7 @@ GALLERIES_BY_YEAR = {
             captions={},
             imagelist=[],
             description="""
-            Cairo - modern, Islamic and Coptic;  Pyramids, Camels and Great Egyptian Museum; Alexandria
+            We spent 5 days in Egypt over Andy's 60th birthday.  All facets of Cairo - modern, colonial, Islamic and Coptic;  Pyramids, Camels and Great Egyptian Museum; and Alexandria on the Mediterranean
             """),
         dict(title="Europe: Mosel",
             imagedir="europe_mosel",
@@ -1342,7 +1360,7 @@ def run():
             info_file_name = year + "/images/" + gallery["imagedir"] + "/index.yaml"
             if os.path.isfile(info_file_name):
                 print("YAML:" + info_file_name)
-                info = yaml.safe_load(open(info_file_name).read())
+                info = yaml.safe_load(open(info_file_name, encoding="utf8").read())
                 gallery.update(info)
 
 
@@ -1404,7 +1422,7 @@ def run():
             html = gallery_template.getOutput(namespace)
 
             outfilename = gallery["filename"]
-            open(outfilename, "w").write(html)
+            open(outfilename, "w", encoding="utf8").write(html)
             print("created", outfilename)
 
 
@@ -1414,7 +1432,7 @@ def run():
         html = annual_template.getOutput(
             dict(year=year, galleries=galleries, previous_years=previous_years)
             )
-        open(outfilename, "w").write(html)
+        open(outfilename, "w", encoding="utf8").write(html)
         print("wrote", outfilename)
 
     #Now do the overall index
