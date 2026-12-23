@@ -23,14 +23,19 @@ GALLERIES_BY_YEAR = {
             captions={},
             imagelist=[],
             description="""
-            Vientiane, Vang Vieng and Luang Prabang
+            From Hong Kong we flew into Vientiane, the capital.  Our hotel overlooked the Mekong.     
+            Then a train to Vang Vieng, a backpacker town full of adventure sports; 
+            and finally on to Luang Prabang, world capital of Buddhist temples, and perhaps the most 
+            beautfiful Asian city we have seen.
             """),
         dict(title="Vietnam",
             imagedir="asia_3",
             captions={},
             imagelist=[],
             description="""
-            Hanoi, Quy Nhon, Saigon and Phu Quoc
+            From Northern Laos we flew an hour to Hanoi for our second visit to 'Nam'.  Foodie treats and communist monuments in Hanoi.  
+            Then a flight to Quy Nhon, a beautiful seaside town little known to tourists.  One night in Saigon.  Then a final few days 
+            in Phu Quoc, their somewhat over-built holiday island, enjoying water parks, fake Italian towns, and watching the Instagram bunnies.
             """),
         dict(title="Northern Lights",
             imagedir="tromso",
@@ -86,7 +91,7 @@ GALLERIES_BY_YEAR = {
             captions={},
             imagelist=[],
             description="""
-            After a tough and busy November, we got awau for 9 days before Christmas to the beautiful island of Barbados.
+            After a tough and busy November, we got away for 9 days before Christmas to the beautiful island of Barbados.
             """)
         ],
     "2025": [
