@@ -1,0 +1,4 @@
+for f in *.JPEG
+do
+  mv "$f" "${f%.JPEG}.jpeg"
+done

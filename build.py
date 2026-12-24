@@ -110,7 +110,7 @@ GALLERIES_BY_YEAR = {
             captions={},
             imagelist=[],
             description="""
-            Andy scheduled his borthday party for May, two months late, in the hope of better weather.  Alas, it didn't work.  Nevertheless, many
+            Andy scheduled his birthday party for May, two months late, in the hope of better weather.  Alas, it didn't work.  Nevertheless, many
             old friends from college and other phases of life joined us for a very British beach party in the rain
             """),
         dict(title="Europe: Mosel",
@@ -118,7 +118,8 @@ GALLERIES_BY_YEAR = {
             captions={},
             imagelist=[],
             description="""
-            Mosel River
+            This summer saw our trusty Volvo's last drive to Croatia, trying to find new routes.  We'd never seen the Mosel valley so spent the first
+            two nights there.  What a stunning region!  A perfect little town or village on every bend in the river.  
             """),
         dict(title="Europe: Innsbruck",
             imagedir="europe_innsbruck",
