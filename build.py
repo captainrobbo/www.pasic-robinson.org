@@ -113,7 +113,7 @@ GALLERIES_BY_YEAR = {
             Andy scheduled his birthday party for May, two months late, in the hope of better weather.  Alas, it didn't work.  Nevertheless, many
             old friends from college and other phases of life joined us for a very British beach party in the rain
             """),
-        dict(title="Europe: Mosel",
+        dict(title="Mosel",
             imagedir="europe_mosel",
             captions={},
             imagelist=[],
@@ -121,21 +121,21 @@ GALLERIES_BY_YEAR = {
             This summer saw our trusty Volvo's last drive to Croatia, trying to find new routes.  We'd never seen the Mosel valley so spent the first
             two nights there.  What a stunning region!  A perfect little town or village on every bend in the river.  
             """),
-        dict(title="Europe: Innsbruck",
-            imagedir="europe_innsbruck",
-            captions={},
-            imagelist=[],
-            description="""
-            Innsbruck and Alpacas
-            """),
-        dict(title="Europe: Italy",
-            imagedir="europe_italy",
-            captions={},
-            imagelist=[],
-            description="""
-            Dolomites, Prosecco and Lakes
-            """),
-        dict(title="Europe: Istria",
+        # dict(title="Europe: Innsbruck",
+        #     imagedir="europe_innsbruck",
+        #     captions={},
+        #     imagelist=[],
+        #     description="""
+        #     Innsbruck and Alpacas
+        #     """),
+        # dict(title="Europe: Italy",
+        #     imagedir="europe_italy",
+        #     captions={},
+        #     imagelist=[],
+        #     description="""
+        #     Dolomites, Prosecco and Lakes
+        #     """),
+        dict(title="Istria",
             imagedir="europe_istria",
             captions={},
             imagelist=[],
