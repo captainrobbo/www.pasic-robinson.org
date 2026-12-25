@@ -142,8 +142,8 @@ GALLERIES_BY_YEAR = {
             description="""
             Istria
             """),
-        dict(title="California",
-            imagedir="california",
+        dict(title="California Wedding",
+            imagedir="cal_wedding",
             captions={},
             imagelist=[],
             description="""
