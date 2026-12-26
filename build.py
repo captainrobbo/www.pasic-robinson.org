@@ -142,6 +142,13 @@ GALLERIES_BY_YEAR = {
             description="""
             Istria
             """),
+        dict(title="California Tour",
+            imagedir="cal_other",
+            captions={},
+            imagelist=[],
+            description="""
+            Up from San Diego to San Francisco and back again, and hanging out in Oceanside
+            """),
         dict(title="California Wedding",
             imagedir="cal_wedding",
             captions={},
